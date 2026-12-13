@@ -145,6 +145,8 @@ Hybrid-LiFi-WiFi-Communication/
 ### My contribution
 ### ESP32 Transmitter Development
 
+  Contributed to the LiFi (Visible Light Communication) module of the Hybrid LiFi–WiFi Communication System project, focusing on the principles and implementation   aspects of optical wireless communication. Explored LED-based data transmission, signal modulation, and photodetector-based reception. Studied the role of VLC     technology in enabling high-speed, energy-efficient, and RF-interference-free communication.
+  
 - Developed the ESP32-based transmitter module.
 - Implemented message processing and transmission logic.
 - Integrated visible LED-based LiFi downlink communication.
@@ -168,6 +170,13 @@ Each member contributed to different aspects of the system, including hardware d
 | Arjun S | Hardware Testing and Documentation |
 
 *Individual responsibilities are listed to acknowledge each member's contribution to the project.*
+
+## Original Project
+
+Hybrid LiFi–WiFi Communication System
+
+Original Repository:
+[View Original Project](https://github.com/abhishek-007a/-Hybrid-LiFi-WiFi-Communication.git)
 
 ## 📜 License
 
